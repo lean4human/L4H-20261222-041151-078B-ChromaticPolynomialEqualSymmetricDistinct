@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-041151-078B-ChromaticPolynomialEqualSymmetricDistinct",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "406b9d681670774c349a5c6fae737c90f24c5d1c9d5c2eda9932d382d6497789",
+      "source": {
+        "revision": "f2ea03ba6865ace99f0b3d13a8f02fd9b8623093",
+        "path": "README.md",
+        "sha256": "587e8605f4f400a097937d9b5e588b8e6473023cc1f9a7f3332dc6bd43888ec2",
+        "authors": [
+          "Richard P. Stanley"
+        ],
+        "locator": "Open Problem Garden 36880, discussion paragraph 2, final sentence",
+        "prior_credit": "Stanley discusses the four-vertex comparison on pages 169–170 of his 1995 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist finite simple graphs with equal chromatic polynomials and different chromatic symmetric functions.",
+          "title": "Equal chromatic polynomials with different chromatic symmetric functions",
+          "value": "This written result separates total coloring counts from counts with prescribed class sizes."
+        },
+        "zh": {
+          "statement": "存在染色多项式相同、染色对称函数不同的有限简单图。",
+          "title": "染色多项式相同而染色对称函数不同的图",
+          "value": "这一已知结果表明，染色总数无法完全确定指定各色使用次数时的染色数。"
+        }
+      }
+    }
+  }
 }
