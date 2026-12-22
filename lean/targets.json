@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "406b9d681670774c349a5c6fae737c90f24c5d1c9d5c2eda9932d382d6497789",
-      "source": {
-        "revision": "f2ea03ba6865ace99f0b3d13a8f02fd9b8623093",
-        "path": "README.md",
-        "sha256": "587e8605f4f400a097937d9b5e588b8e6473023cc1f9a7f3332dc6bd43888ec2",
-        "authors": [
-          "Richard P. Stanley"
-        ],
-        "locator": "Open Problem Garden 36880, discussion paragraph 2, final sentence",
-        "prior_credit": "Stanley discusses the four-vertex comparison on pages 169–170 of his 1995 paper."
-      },
       "reading": {
         "en": {
           "statement": "There exist finite simple graphs with equal chromatic polynomials and different chromatic symmetric functions.",
@@ -35,7 +23,43 @@
           "title": "染色多项式相同而染色对称函数不同的图",
           "value": "这一已知结果表明，染色总数无法完全确定指定各色使用次数时的染色数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The total counts agree for every palette, including the empty palette. One unequal coefficient suffices.",
+        "correspondence": {
+          "conclusion": "There exist finite simple graphs with equal chromatic polynomials and different chromatic symmetric functions.",
+          "correspondence": "Equality of chromatic polynomials is tested by their values at every natural number. A different monomial coefficient has finite support, so some finite palette detects it.",
+          "definitions": "All graphs are finite, simple and undirected. Trees are nonempty, connected, acyclic and unrooted. A proper coloring gives adjacent vertices different labels. For a palette of k labels, a vector of k nonnegative integers specifies the sizes of the color classes in order. Equality of chromatic symmetric functions means equality of the counts for every such vector and every positive k.",
+          "hypotheses": "The total counts agree for every palette, including the empty palette. One unequal coefficient suffices.",
+          "reviewer": "site-review-SghEe7OelEZuaDDMYvUIXPjM6Swdzst1QOV76584w0k",
+          "scope": "Equality of chromatic polynomials is tested by their values at every natural number. A different monomial coefficient has finite support, so some finite palette detects it.",
+          "source_statement": "There exist finite simple graphs with equal chromatic polynomials and different chromatic symmetric functions."
+        },
+        "dependencies": "Mathlib simple graphs and cardinalities of finite types. Every vertex and palette type is finite.",
+        "domains": "All graphs are finite, simple and undirected. Trees are nonempty, connected, acyclic and unrooted. A proper coloring gives adjacent vertices different labels. For a palette of k labels, a vector of k nonnegative integers specifies the sizes of the color classes in order. Equality of chromatic symmetric functions means equality of the counts for every such vector and every positive k.",
+        "evidence": {
+          "audit_sha256": "aa64a0a83f54117c22ee7ec274d747ecb5972e2c7d862de201bee2a22abc3983",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8b0ab891faa4910fbf2818df98d7d086bb5bfa61e3f9d242eaa2589b86625151"
+        },
+        "nonvacuity": "The four-vertex path and star are the two tree shapes relevant to Stanley’s comparison.",
+        "preparer": "site-publication-f2ea03ba6865ace99f0b3d13a8f02fd9b8623093",
+        "reviewer": "site-review-SghEe7OelEZuaDDMYvUIXPjM6Swdzst1QOV76584w0k",
+        "source_sha256": "587e8605f4f400a097937d9b5e588b8e6473023cc1f9a7f3332dc6bd43888ec2",
+        "target_digest": "406b9d681670774c349a5c6fae737c90f24c5d1c9d5c2eda9932d382d6497789"
+      },
+      "source": {
+        "authors": [
+          "Richard P. Stanley"
+        ],
+        "locator": "Open Problem Garden 36880, discussion paragraph 2, final sentence",
+        "path": "README.md",
+        "prior_credit": "Stanley discusses the four-vertex comparison on pages 169–170 of his 1995 paper.",
+        "revision": "f2ea03ba6865ace99f0b3d13a8f02fd9b8623093",
+        "sha256": "587e8605f4f400a097937d9b5e588b8e6473023cc1f9a7f3332dc6bd43888ec2"
+      },
+      "state": "ready",
+      "target_digest": "406b9d681670774c349a5c6fae737c90f24c5d1c9d5c2eda9932d382d6497789"
     }
   }
 }
