@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Equal chromatic polynomials force equal orders, since the degree of the polynomial is the order, so no mixed-order witness exists.",
+      "clause": "pair",
+      "conclusion": "This clause introduces the witnesses, and the target asserts that they satisfy both the polynomial and the coefficient conjuncts.",
+      "definitions": "The graphs are Mathlib simple graphs on the first n and the first m natural numbers, finite, loopless and undirected as in the source.",
+      "dependencies": "Only Mathlib simple graphs on finite index types and Nat.card are used. The file elaborates without messages on the pinned toolchain.",
+      "hypotheses": "No tree or connectivity condition is imposed, as the sentence speaks of graphs in general and not only of trees.",
+      "nonvacuity": "The four-vertex path and the star with three leaves are a witness, so the existential is true and the target is provable.",
+      "quantifiers": "Existential over two orders and one simple graph on each vertex set, matching the claim that examples of such graphs exist.",
+      "scope_and_credit": "It covers the sentence of the Garden note and Stanley's remarks on pages 169 and 170 of his 1995 paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero colors both sides count the empty coloring only for empty graphs, and at one color only for edgeless graphs, consistently.",
+      "clause": "total",
+      "conclusion": "It states that the two graphs have the same chromatic polynomial, the first half of the sentence in paragraph 2.",
+      "definitions": "The number of proper colorings with k colors is the chromatic polynomial evaluated at k, so this is equality of the two polynomials at all naturals.",
+      "dependencies": "Only Nat.card of subtypes of maps into Fin k and the adjacency relations are used.",
+      "hypotheses": "Two polynomials that agree at infinitely many natural numbers are equal, so the clause is exactly equality of chromatic polynomials.",
+      "nonvacuity": "For the four-vertex path and star both counts are k times the cube of k minus one, as for every four-vertex tree.",
+      "quantifiers": "Universal over every natural number k, including zero, comparing the numbers of proper colorings with k labeled colors.",
+      "scope_and_credit": "The equality for trees of equal order is stated by Stanley on page 170, and it is the specialization of Proposition 2.2 on page 169.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vector whose entries do not add up to the common order gives zero on both sides and can never be the separating witness.",
+      "clause": "sizes",
+      "conclusion": "Together with the next clause it says that some coefficient differs, that is the chromatic symmetric functions are distinct.",
+      "definitions": "The coefficient of a monomial is the number of proper colorings whose class sizes are given by the vector, as in paragraph 1.",
+      "dependencies": "Uses the same coefficient expression as the other targets, built from Nat.card and Fin k, with no new definition.",
+      "hypotheses": "No positivity is required on k here, which is harmless, since an existential witness with k zero would still need different counts.",
+      "nonvacuity": "With two colors and class sizes two and two the path has two proper colorings and the star has none.",
+      "quantifiers": "Existential over one palette size and one vector of class sizes, which selects a single monomial of the formal sums.",
+      "scope_and_credit": "It covers the words distinct chromatic symmetric functions in the final sentence of paragraph 2 of the Garden note.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the graphs were isomorphic all counts would agree, so any witness is automatically a nonisomorphic pair.",
+      "clause": "different",
+      "conclusion": "It asserts that the two coefficients differ, completing the statement that the functions are distinct while the polynomials agree.",
+      "definitions": "Inequality of the two natural number counts means that the two monomial coefficients differ for this vector.",
+      "dependencies": "Only inequality of natural numbers is involved, so no coercion or extra import is needed.",
+      "hypotheses": "The same palette and the same vector are used on both sides, so the difference reflects the graphs alone.",
+      "nonvacuity": "For the path and the star the counts two and zero differ, which I checked by hand from the two bipartitions.",
+      "quantifiers": "No new quantifier. It compares the two counts for the palette and vector chosen in the sizes clause.",
+      "scope_and_credit": "Credited to Stanley, who states on pages 169 and 170 that his function distinguishes all eleven four-vertex graphs.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8b0ab891faa4910fbf2818df98d7d086bb5bfa61e3f9d242eaa2589b86625151",
+  "repository": "lean4human/L4H-20261222-041151-078B-ChromaticPolynomialEqualSymmetricDistinct",
+  "reviewer_operation": "site-review-SghEe7OelEZuaDDMYvUIXPjM6Swdzst1QOV76584w0k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four clauses cover the whole final sentence of discussion paragraph 2. Pair chooses two finite simple graphs, total says that they have the same number of proper colorings with k colors for every k, which is equality of chromatic polynomials, and sizes with different exhibit one monomial whose coefficients differ, which is distinctness of the chromatic symmetric functions. Nothing is omitted and nothing is added.",
+  "source_digest": "587e8605f4f400a097937d9b5e588b8e6473023cc1f9a7f3332dc6bd43888ec2",
+  "target_id": "proposition"
+}
